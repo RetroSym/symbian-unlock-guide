@@ -65,3 +65,7 @@ Cleanup: uninstall SafeManager, then EasyHackKit.  KEEP ROMPatcher+.  Reinsert S
 - **EasyHackKit 2.0** — by **Alireza.M**, http://s60world.ir
 - Original `ReadMe_Help.txt` by Alireza Elahi (2025)
 - This guide written up from the EasyHackKit video tutorial + help file. See [CREDITS.md](CREDITS.md).
+
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
